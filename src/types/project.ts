@@ -16,6 +16,7 @@ export interface LocalizedContent {
 export interface Project {
   id: string;
   pinned: boolean;
+  archived?: boolean;
   cover_img: string;
   imgs: string[];
   technologies: Skill[];
