@@ -1,9 +1,7 @@
 import { Trans, useTranslation } from 'react-i18next';
 import { Download, CheckCircle2 } from 'lucide-react';
 import { Button } from '@components/ui/Button';
-import cvFileWeb from '@/assets/docs/Adrien_Schroedel_CV_2026_07_Web.pdf';
-import cvFileSoftware from '@/assets/docs/Adrien_Schroedel_CV_2026_07_Logiciel.pdf';
-import cvFileGame from '@/assets/docs/Adrien_Schroedel_CV_2026_06_Jeux.pdf';
+import cvFileSoftware from '@/assets/docs/Adrien_Schroedel_CV_2026_12_Logiciel.pdf';
 import { aboutSkills } from '@/data/skills';
 import { cn, openExternalLink } from '@/lib/utils';
 
@@ -38,18 +36,18 @@ export function About() {
             <p className="mt-6 section-copy">{t('sections.about.p3')}</p>
             
             <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap">
-              <Button className="group w-full sm:w-auto" size="lg" onClick={() => openExternalLink(cvFileWeb)}>
+              {/* <Button className="group w-full sm:w-auto" size="lg" onClick={() => openExternalLink(cvFileWeb)}>
                 <Download className="mr-2 h-5 w-5 transition-transform group-hover:translate-y-1" />
                 {t('sections.about.resume-title-web')}
-              </Button>
+              </Button> */}
               <Button className="group w-full sm:w-auto" size="lg" onClick={() => openExternalLink(cvFileSoftware)}>
                 <Download className="mr-2 h-5 w-5 transition-transform group-hover:translate-y-1" />
                 {t('sections.about.resume-title-software')}
               </Button>
-              <Button className="group w-full sm:w-auto" size="lg" onClick={() => openExternalLink(cvFileGame)}>
+              {/* <Button className="group w-full sm:w-auto" size="lg" onClick={() => openExternalLink(cvFileGame)}>
                 <Download className="mr-2 h-5 w-5 transition-transform group-hover:translate-y-1" />
                 {t('sections.about.resume-title-game')}
-              </Button>
+              </Button> */}
             </div>
           </div>
 
