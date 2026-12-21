@@ -19,7 +19,7 @@ export function PortfolioGrid() {
   const displayedProjects = showAll ? projects : pinnedProjects;
 
   return (
-    <section id="portfolio" className="py-24 bg-[var(--bg)]">
+    <section id="portfolio" className="py-24 bg-(--bg)">
       <div className="container mx-auto px-4">
         <div className="section-shell px-6 py-10 md:px-10 md:py-12">
         {/* Header */}
@@ -47,7 +47,7 @@ export function PortfolioGrid() {
         <LayoutGroup>
           <motion.div 
             layout
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+            className="portfolio-grid"
           >
             <AnimatePresence mode="popLayout">
               {displayedProjects.map((project) => (

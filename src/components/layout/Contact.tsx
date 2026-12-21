@@ -5,10 +5,10 @@ import { contactMethods, socials, type ContactMethod, type SocialLink } from '@/
 import { openExternalLink } from '@/lib/utils';
 import { SafeRichText } from '@components/ui/SafeRichText';
 
-function ContactMethodCard({ method }: { method: ContactMethod }) {
+function ContactMethodCard({ contactMethod: method }: { contactMethod: ContactMethod }) {
   const { t } = useTranslation();
   const valueClassName = method.truncateValue
-    ? 'text-theme-strong font-medium truncate'
+    ? 'block max-w-full truncate text-theme-strong font-medium'
     : 'text-theme-strong font-medium';
 
   return (
@@ -21,11 +21,11 @@ function ContactMethodCard({ method }: { method: ContactMethod }) {
       <div className="icon-chip">
         <method.icon className="h-6 w-6" />
       </div>
-      <div className="text-left">
+      <div className="min-w-0 flex-1 text-left">
         <p className="text-theme text-xs font-semibold uppercase tracking-wider">
           {t(method.labelKey)}
         </p>
-        <p className={valueClassName}>{method.value}</p>
+        <span className={valueClassName}>{method.value}</span>
       </div>
     </a>
   );
@@ -65,7 +65,7 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="border-t border-[var(--border)] bg-[var(--bg)] py-24">
+    <section id="contact" className="border-t border-(--border) bg-(--bg) py-24">
       <div className="container mx-auto px-4">
         <div className="section-shell flex flex-col items-center px-6 py-12 text-center md:px-10">
           <h2 className="section-heading mb-6">
@@ -79,9 +79,9 @@ export function Contact() {
 
           {/* Contact Cards */}
 
-          <div className="grid grid-cols md:grid-cols-2 gap-6 mb-12 w-full max-w-2xl">
+          <div className="contact-cards-grid mb-12">
             {contactMethods.map((method) => (
-              <ContactMethodCard key={method.href} method={method} />
+              <ContactMethodCard key={method.href} contactMethod={method} />
             ))}
           </div>
 
@@ -95,7 +95,7 @@ export function Contact() {
 
           {/* Footer */}
 
-          <div className="w-full pt-12 border-t border-[var(--border)]">
+          <div className="w-full pt-12 border-t border-(--border)">
 
             <span className="react-badge mb-6">
               <Atom className="h-3.5 w-3.5" />
