@@ -75,7 +75,7 @@ export const projects: Project[] = [
   },
   {
     id: 'sorting-bubble',
-    pinned: false,
+    pinned: true,
     cover_img: getAssetUrl('sorting-bubble_cover.jpg'),
     imgs: [
       getAssetUrl('sorting-bubble_1.jpg'),
@@ -206,6 +206,7 @@ export const projects: Project[] = [
   {
     id: 'the-kairi-invasion',
     pinned: false,
+    archived: true,
     cover_img: getAssetUrl('theKairiInvasionCover.jpg'),
     imgs: [
       getAssetUrl('theKairiInvasion_1.jpg'),
@@ -241,6 +242,7 @@ export const projects: Project[] = [
   {
     id: 'find-mocha',
     pinned: true,
+    archived: true,
     cover_img: getAssetUrl('find_mocha_cover.jpg'),
     imgs: [
       getAssetUrl('find_mocha_1.jpg'),
@@ -268,8 +270,8 @@ export const projects: Project[] = [
       fr: "5 mois"
     },
     description: {
-      en: '*Find Mocha* remains my favorite personal project to date. At first, I wanted to create it as a gift for a close friend, which explains the level of commitment I put into it from day one.<nl>In this homemade platformer, you play as a little bear named Milk, exploring candy-like mountains to find his friend Mocha.<nl>Different power-ups support you along the journey, but beware of the bad-thought monsters.<nl>You can play it by downloading the game on GitHub.',
-      fr: '*Find Mocha* reste mon projet personnel préféré à ce jour. À l\'origine, je voulais l\'offrir en cadeau à un ami très proche, ce qui explique le niveau d\'implication que j\'y ai mis dès le premier jour.<nl>Dans ce platformer fait maison, vous incarnez un petit ours nommé Milk, qui explore des montagnes sucrées pour retrouver son ami Mocha.<nl>Différents power-ups vous accompagnent tout au long de l\'aventure, mais attention aux monstres de mauvaises pensées.<nl>Vous pouvez y jouer en téléchargeant le jeu sur GitHub.'
+      en: '*Find Mocha* remains my favorite personal project to date. At first, this was supposed to be a gift for a friend.<nl>In this homemade platformer, you play as a little bear named Milk, exploring candy-like mountains to find his friend Mocha.<nl>Different power-ups support you along the journey, but beware of the bad-thought monsters.<nl>You can play it by downloading the game on GitHub.',
+      fr: '*Find Mocha* reste mon projet personnel préféré à ce jour. À l\'origine, ce jeu était un cadeau pour un proche.<nl>Dans ce platformer fait maison, vous incarnez un petit ours nommé Milk, qui explore des montagnes sucrées pour retrouver son ami Mocha.<nl>Différents power-ups vous accompagnent tout au long de l\'aventure, mais attention aux monstres de mauvaises pensées.<nl>Vous pouvez y jouer en téléchargeant le jeu sur GitHub.'
     }
   },
   {
@@ -317,6 +319,7 @@ export const projects: Project[] = [
   {
     id: 'shipping-time',
     pinned: false,
+    archived: true,
     cover_img: getAssetUrl('shippingTimeCover.jpg'),
     imgs: [
       getAssetUrl('shippingTime.jpg')
@@ -416,6 +419,7 @@ export const projects: Project[] = [
   {
     id: 'translimation',
     pinned: false,
+    archived: true,
     cover_img: getAssetUrl('translimationCover.jpg'),
     imgs: [
       getAssetUrl('translimation.jpg')
@@ -450,6 +454,7 @@ export const projects: Project[] = [
   {
     id: 'exploding-tree',
     pinned: false,
+    archived: true,
     cover_img: getAssetUrl('explodingTreeCover.jpg'),
     imgs: [
       getAssetUrl('explodingTree.jpg')

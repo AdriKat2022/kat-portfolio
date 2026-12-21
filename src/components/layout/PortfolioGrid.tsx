@@ -13,10 +13,12 @@ export function PortfolioGrid() {
   const [showAll, setShowAll] = useState(false);
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
-  const pinnedProjects = projects.filter((p) => p.pinned);
-  const otherProjects = projects.filter((p) => !p.pinned);
+  const projectsToShow = projects.filter((p) => (p.archived !== true));
 
-  const displayedProjects = showAll ? projects : pinnedProjects;
+  const pinnedProjects = projectsToShow.filter((p) => (p.pinned && p.archived !== true));
+  const otherProjects = projectsToShow.filter((p) => (!p.pinned && p.archived !== true));
+
+  const displayedProjects = showAll ? projectsToShow : pinnedProjects;
 
   return (
     <section id="portfolio" className="py-24 bg-(--bg)">
