@@ -353,11 +353,10 @@ a {
 
 	.contact-cards-grid {
 		display: grid;
-		width: fit-content;
-		max-width: 100%;
-		justify-content: center;
-		grid-template-columns: repeat(2, minmax(18rem, max-content));
+		width: 100%;
+		grid-template-columns: minmax(0, 24rem);
 		gap: 1.5rem;
+		justify-content: center;
 	}
 
 	.skill-list {
@@ -1010,6 +1009,12 @@ a {
 		background: linear-gradient(to bottom, var(--scanline-color), transparent 40%, transparent 60%, var(--scanline-color));
 		opacity: 0.08;
 	}
+}
+
+@media (min-width: 40rem) {
+  .contact-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 24rem));
+  }
 }
 
 @media (max-width: 720px) {
