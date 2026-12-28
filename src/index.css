@@ -353,10 +353,10 @@ a {
 
 	.contact-cards-grid {
 		display: grid;
-		width: fit-content;
+		width: 100%;
 		max-width: 100%;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 24rem));
 		justify-content: center;
-		grid-template-columns: repeat(2, minmax(18rem, max-content));
 		gap: 1.5rem;
 	}
 
